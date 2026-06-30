@@ -1,0 +1,18 @@
+# NOTE: If you export your dataset from Roboflow in 'YOLOv8' format, 
+# it will provide its own 'data.yaml' file. You can pass that file 
+# directly to the training script using:
+# python pipeline/train_containers.py --data path/to/roboflow/data.yaml
+
+path: ./datasets/containers  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+test:  # test images (optional)
+
+# Classes
+names:
+  0: Tyre
+  1: Tarp
+  2: Metal_Container
+  3: Plastic_Bottle
+  4: Solid_Waste
+  5: Mud_Pot

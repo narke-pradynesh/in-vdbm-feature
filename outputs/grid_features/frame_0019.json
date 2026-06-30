@@ -1,0 +1,3846 @@
+{
+  "frame_id": "frame_0019.jpg",
+  "timestamp": "1970-01-01T00:00:00.633333Z",
+  "cells": [
+    {
+      "cell_id": 0,
+      "x": 0,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.1445084512233734,
+        "stagnant_water": 0.1999845802783966
+      }
+    },
+    {
+      "cell_id": 1,
+      "x": 120,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.21488556265830994,
+        "stagnant_water": 0.19991964101791382
+      }
+    },
+    {
+      "cell_id": 2,
+      "x": 240,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.26222744584083557,
+        "stagnant_water": 0.19973796606063843
+      }
+    },
+    {
+      "cell_id": 3,
+      "x": 360,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.4337199628353119,
+        "stagnant_water": 0.19972704350948334
+      }
+    },
+    {
+      "cell_id": 4,
+      "x": 480,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.5496745705604553,
+        "stagnant_water": 0.19899386167526245
+      }
+    },
+    {
+      "cell_id": 5,
+      "x": 600,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.4788685739040375,
+        "stagnant_water": 0.19920606911182404
+      }
+    },
+    {
+      "cell_id": 6,
+      "x": 720,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.4286407232284546,
+        "stagnant_water": 0.1980772465467453
+      }
+    },
+    {
+      "cell_id": 7,
+      "x": 840,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.36427822709083557,
+        "stagnant_water": 0.19677236676216125
+      }
+    },
+    {
+      "cell_id": 8,
+      "x": 960,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.5349220633506775,
+        "stagnant_water": 0.196022629737854
+      }
+    },
+    {
+      "cell_id": 9,
+      "x": 1080,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7029167413711548,
+        "stagnant_water": 0.1940041035413742
+      }
+    },
+    {
+      "cell_id": 10,
+      "x": 1200,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.6465563178062439,
+        "stagnant_water": 0.19457949697971344
+      }
+    },
+    {
+      "cell_id": 11,
+      "x": 1320,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 1.548348336655181e-05,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.6927263140678406,
+        "stagnant_water": 0.19287221133708954
+      }
+    },
+    {
+      "cell_id": 12,
+      "x": 1440,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 4.0006369090406224e-05,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.6481178402900696,
+        "stagnant_water": 0.1943524032831192
+      }
+    },
+    {
+      "cell_id": 13,
+      "x": 1560,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.6093192100524902,
+        "stagnant_water": 0.19518418610095978
+      }
+    },
+    {
+      "cell_id": 14,
+      "x": 1680,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.00013559476064983755,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.703467071056366,
+        "stagnant_water": 0.19494754076004028
+      }
+    },
+    {
+      "cell_id": 15,
+      "x": 1800,
+      "y": 0,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7964996695518494,
+        "stagnant_water": 0.1958419382572174
+      }
+    },
+    {
+      "cell_id": 16,
+      "x": 0,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.3230377733707428,
+        "stagnant_water": 0.19706791639328003
+      }
+    },
+    {
+      "cell_id": 17,
+      "x": 120,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.4092927873134613,
+        "stagnant_water": 0.19617432355880737
+      }
+    },
+    {
+      "cell_id": 18,
+      "x": 240,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.43812742829322815,
+        "stagnant_water": 0.19645002484321594
+      }
+    },
+    {
+      "cell_id": 19,
+      "x": 360,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.5869491100311279,
+        "stagnant_water": 0.19649605453014374
+      }
+    },
+    {
+      "cell_id": 20,
+      "x": 480,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.740941047668457,
+        "stagnant_water": 0.19589346647262573
+      }
+    },
+    {
+      "cell_id": 21,
+      "x": 600,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.6408859491348267,
+        "stagnant_water": 0.19515928626060486
+      }
+    },
+    {
+      "cell_id": 22,
+      "x": 720,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0001242434955202043,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.6228930950164795,
+        "stagnant_water": 0.19471639394760132
+      }
+    },
+    {
+      "cell_id": 23,
+      "x": 840,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.001830628956668079,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.5008794665336609,
+        "stagnant_water": 0.19419492781162262
+      }
+    },
+    {
+      "cell_id": 24,
+      "x": 960,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.00452709523960948,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.614751935005188,
+        "stagnant_water": 0.19367069005966187
+      }
+    },
+    {
+      "cell_id": 25,
+      "x": 1080,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.00428921589627862,
+        "vegetation": 0.0040260618552565575,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.8706946969032288,
+        "stagnant_water": 0.1937299519777298
+      }
+    },
+    {
+      "cell_id": 26,
+      "x": 1200,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.008907865732908249,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.8210948705673218,
+        "stagnant_water": 0.19132547080516815
+      }
+    },
+    {
+      "cell_id": 27,
+      "x": 1320,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.009191176854074001,
+        "vegetation": 0.04645359888672829,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.8588401675224304,
+        "stagnant_water": 0.20240159332752228
+      }
+    },
+    {
+      "cell_id": 28,
+      "x": 1440,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.03623245656490326,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.814473569393158,
+        "stagnant_water": 0.1972385197877884
+      }
+    },
+    {
+      "cell_id": 29,
+      "x": 1560,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.08442343771457672,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7783578634262085,
+        "stagnant_water": 0.2049737423658371
+      }
+    },
+    {
+      "cell_id": 30,
+      "x": 1680,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0036764706019312143,
+        "vegetation": 0.033330038189888,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.8883282542228699,
+        "stagnant_water": 0.1997586488723755
+      }
+    },
+    {
+      "cell_id": 31,
+      "x": 1800,
+      "y": 68,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.1248774528503418,
+        "vegetation": 0.01621045172214508,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.943682849407196,
+        "stagnant_water": 0.2582048177719116
+      }
+    },
+    {
+      "cell_id": 32,
+      "x": 0,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 3.764762368518859e-05,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.49938857555389404,
+        "stagnant_water": 0.1944730281829834
+      }
+    },
+    {
+      "cell_id": 33,
+      "x": 120,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.603547215461731,
+        "stagnant_water": 0.19440454244613647
+      }
+    },
+    {
+      "cell_id": 34,
+      "x": 240,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.6141564846038818,
+        "stagnant_water": 0.1953449547290802
+      }
+    },
+    {
+      "cell_id": 35,
+      "x": 360,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7359308004379272,
+        "stagnant_water": 0.19625703990459442
+      }
+    },
+    {
+      "cell_id": 36,
+      "x": 480,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.040931373834609985,
+        "vegetation": 0.0009013890521600842,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9041141271591187,
+        "stagnant_water": 0.21426323056221008
+      }
+    },
+    {
+      "cell_id": 37,
+      "x": 600,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.01742168888449669,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7538840174674988,
+        "stagnant_water": 0.19111546874046326
+      }
+    },
+    {
+      "cell_id": 38,
+      "x": 720,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2023777961730957,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.8081408739089966,
+        "stagnant_water": 0.2152724415063858
+      }
+    },
+    {
+      "cell_id": 39,
+      "x": 840,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.22728604078292847,
+        "shadow": 0.00024509805371053517,
+        "containers": 0.0,
+        "water_proximity": 0.611454963684082,
+        "stagnant_water": 0.22114033997058868
+      }
+    },
+    {
+      "cell_id": 40,
+      "x": 960,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.10734129697084427,
+        "shadow": 0.0006127451197244227,
+        "containers": 0.0,
+        "water_proximity": 0.6221064329147339,
+        "stagnant_water": 0.19964858889579773
+      }
+    },
+    {
+      "cell_id": 41,
+      "x": 1080,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.10558748245239258,
+        "shadow": 0.00024509805371053517,
+        "containers": 0.0,
+        "water_proximity": 0.8688468337059021,
+        "stagnant_water": 0.20465147495269775
+      }
+    },
+    {
+      "cell_id": 42,
+      "x": 1200,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.11047748476266861,
+        "shadow": 0.004166666883975267,
+        "containers": 0.0,
+        "water_proximity": 0.8966544270515442,
+        "stagnant_water": 0.2027805596590042
+      }
+    },
+    {
+      "cell_id": 43,
+      "x": 1320,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.011274510063230991,
+        "vegetation": 0.08259762078523636,
+        "shadow": 0.0006127451197244227,
+        "containers": 0.0,
+        "water_proximity": 0.8927931189537048,
+        "stagnant_water": 0.20867444574832916
+      }
+    },
+    {
+      "cell_id": 44,
+      "x": 1440,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.00428921589627862,
+        "vegetation": 0.07193470746278763,
+        "shadow": 0.0015931372763589025,
+        "containers": 0.0,
+        "water_proximity": 0.9084415435791016,
+        "stagnant_water": 0.2047959268093109
+      }
+    },
+    {
+      "cell_id": 45,
+      "x": 1560,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.00428921589627862,
+        "vegetation": 0.15092647075653076,
+        "shadow": 0.0006127451197244227,
+        "containers": 0.0,
+        "water_proximity": 0.8924928903579712,
+        "stagnant_water": 0.21449676156044006
+      }
+    },
+    {
+      "cell_id": 46,
+      "x": 1680,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.22720588743686676,
+        "vegetation": 0.03684612736105919,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.960555911064148,
+        "stagnant_water": 0.31168609857559204
+      }
+    },
+    {
+      "cell_id": 47,
+      "x": 1800,
+      "y": 136,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.12745098769664764,
+        "vegetation": 0.03519776090979576,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9664429426193237,
+        "stagnant_water": 0.26050713658332825
+      }
+    },
+    {
+      "cell_id": 48,
+      "x": 0,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.004763712640851736,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.675967812538147,
+        "stagnant_water": 0.1948944628238678
+      }
+    },
+    {
+      "cell_id": 49,
+      "x": 120,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0022570996079593897,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7926374673843384,
+        "stagnant_water": 0.19496573507785797
+      }
+    },
+    {
+      "cell_id": 50,
+      "x": 240,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0052329907193779945,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7923466563224792,
+        "stagnant_water": 0.1952371597290039
+      }
+    },
+    {
+      "cell_id": 51,
+      "x": 360,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.008443108759820461,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.8656423687934875,
+        "stagnant_water": 0.19432902336120605
+      }
+    },
+    {
+      "cell_id": 52,
+      "x": 480,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.024632353335618973,
+        "vegetation": 0.011614173650741577,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9474992156028748,
+        "stagnant_water": 0.20125716924667358
+      }
+    },
+    {
+      "cell_id": 53,
+      "x": 600,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.01630277931690216,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.7834683656692505,
+        "stagnant_water": 0.18577730655670166
+      }
+    },
+    {
+      "cell_id": 54,
+      "x": 720,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.00428921589627862,
+        "vegetation": 0.13076424598693848,
+        "shadow": 0.0015931372763589025,
+        "containers": 0.0,
+        "water_proximity": 0.9018054604530334,
+        "stagnant_water": 0.20368963479995728
+      }
+    },
+    {
+      "cell_id": 55,
+      "x": 840,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.16857847571372986,
+        "shadow": 0.015931373462080956,
+        "containers": 0.0,
+        "water_proximity": 0.6600765585899353,
+        "stagnant_water": 0.20964908599853516
+      }
+    },
+    {
+      "cell_id": 56,
+      "x": 960,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.051630470901727676,
+        "shadow": 0.05355392023921013,
+        "containers": 0.0,
+        "water_proximity": 0.7022273540496826,
+        "stagnant_water": 0.1960117518901825
+      }
+    },
+    {
+      "cell_id": 57,
+      "x": 1080,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.027098577469587326,
+        "shadow": 0.06200980395078659,
+        "containers": 0.0,
+        "water_proximity": 0.7599543333053589,
+        "stagnant_water": 0.19575659930706024
+      }
+    },
+    {
+      "cell_id": 58,
+      "x": 1200,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.04802585393190384,
+        "shadow": 0.10539215803146362,
+        "containers": 0.0,
+        "water_proximity": 0.802566647529602,
+        "stagnant_water": 0.20457576215267181
+      }
+    },
+    {
+      "cell_id": 59,
+      "x": 1320,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.007843137718737125,
+        "vegetation": 0.08025683462619781,
+        "shadow": 0.007352941203862429,
+        "containers": 0.0,
+        "water_proximity": 0.9198803901672363,
+        "stagnant_water": 0.20693057775497437
+      }
+    },
+    {
+      "cell_id": 60,
+      "x": 1440,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.009068627841770649,
+        "vegetation": 0.2452106773853302,
+        "shadow": 0.007107843179255724,
+        "containers": 0.0,
+        "water_proximity": 0.8962770104408264,
+        "stagnant_water": 0.22956544160842896
+      }
+    },
+    {
+      "cell_id": 61,
+      "x": 1560,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.20921631157398224,
+        "shadow": 0.0037990196142345667,
+        "containers": 0.0,
+        "water_proximity": 0.8984436988830566,
+        "stagnant_water": 0.22431984543800354
+      }
+    },
+    {
+      "cell_id": 62,
+      "x": 1680,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.011519608087837696,
+        "vegetation": 0.11477898806333542,
+        "shadow": 0.0004901961074210703,
+        "containers": 0.0,
+        "water_proximity": 0.9124696850776672,
+        "stagnant_water": 0.21489623188972473
+      }
+    },
+    {
+      "cell_id": 63,
+      "x": 1800,
+      "y": 204,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.01825980469584465,
+        "vegetation": 0.12870357930660248,
+        "shadow": 0.0004901961074210703,
+        "containers": 0.0,
+        "water_proximity": 0.8999477624893188,
+        "stagnant_water": 0.21960721909999847
+      }
+    },
+    {
+      "cell_id": 64,
+      "x": 0,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.08237749338150024,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.8530048727989197,
+        "stagnant_water": 0.19986578822135925
+      }
+    },
+    {
+      "cell_id": 65,
+      "x": 120,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.017401961609721184,
+        "vegetation": 0.024390412494540215,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9372931122779846,
+        "stagnant_water": 0.2036547213792801
+      }
+    },
+    {
+      "cell_id": 66,
+      "x": 240,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.021568628028035164,
+        "vegetation": 0.011942584067583084,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9311490654945374,
+        "stagnant_water": 0.20327797532081604
+      }
+    },
+    {
+      "cell_id": 67,
+      "x": 360,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0938725471496582,
+        "vegetation": 0.011481236666440964,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9627640843391418,
+        "stagnant_water": 0.23730534315109253
+      }
+    },
+    {
+      "cell_id": 68,
+      "x": 480,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.15833333134651184,
+        "vegetation": 0.018901214003562927,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9472792148590088,
+        "stagnant_water": 0.268726110458374
+      }
+    },
+    {
+      "cell_id": 69,
+      "x": 600,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.02153933048248291,
+        "shadow": 0.0013480392517521977,
+        "containers": 0.0,
+        "water_proximity": 0.7517308592796326,
+        "stagnant_water": 0.18726354837417603
+      }
+    },
+    {
+      "cell_id": 70,
+      "x": 720,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.10003546625375748,
+        "shadow": 0.002205882454290986,
+        "containers": 0.0,
+        "water_proximity": 0.8164748549461365,
+        "stagnant_water": 0.2030789852142334
+      }
+    },
+    {
+      "cell_id": 71,
+      "x": 840,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0913611501455307,
+        "shadow": 0.1302696019411087,
+        "containers": 0.0,
+        "water_proximity": 0.7156158089637756,
+        "stagnant_water": 0.212808296084404
+      }
+    },
+    {
+      "cell_id": 72,
+      "x": 960,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0604143850505352,
+        "shadow": 0.13872548937797546,
+        "containers": 0.0,
+        "water_proximity": 0.8323675990104675,
+        "stagnant_water": 0.20821513235569
+      }
+    },
+    {
+      "cell_id": 73,
+      "x": 1080,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.01617647148668766,
+        "vegetation": 0.037251066416502,
+        "shadow": 0.11237744987010956,
+        "containers": 0.0,
+        "water_proximity": 0.8914506435394287,
+        "stagnant_water": 0.2099819779396057
+      }
+    },
+    {
+      "cell_id": 74,
+      "x": 1200,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.07045488804578781,
+        "shadow": 0.021568628028035164,
+        "containers": 0.0,
+        "water_proximity": 0.7958984375,
+        "stagnant_water": 0.20151056349277496
+      }
+    },
+    {
+      "cell_id": 75,
+      "x": 1320,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.10017584264278412,
+        "shadow": 0.016911765560507774,
+        "containers": 0.0,
+        "water_proximity": 0.8801620006561279,
+        "stagnant_water": 0.20738932490348816
+      }
+    },
+    {
+      "cell_id": 76,
+      "x": 1440,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.04264706000685692,
+        "vegetation": 0.26038479804992676,
+        "shadow": 0.08161764591932297,
+        "containers": 0.0,
+        "water_proximity": 0.9010820984840393,
+        "stagnant_water": 0.25117188692092896
+      }
+    },
+    {
+      "cell_id": 77,
+      "x": 1560,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.3056669235229492,
+        "shadow": 0.024264706298708916,
+        "containers": 0.0,
+        "water_proximity": 0.8534954190254211,
+        "stagnant_water": 0.23959797620773315
+      }
+    },
+    {
+      "cell_id": 78,
+      "x": 1680,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.002573529491201043,
+        "vegetation": 0.25097647309303284,
+        "shadow": 0.016789216548204422,
+        "containers": 0.0,
+        "water_proximity": 0.8784817457199097,
+        "stagnant_water": 0.23069484531879425
+      }
+    },
+    {
+      "cell_id": 79,
+      "x": 1800,
+      "y": 272,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2133716344833374,
+        "shadow": 0.006495098117738962,
+        "containers": 0.0,
+        "water_proximity": 0.7487804889678955,
+        "stagnant_water": 0.2237081229686737
+      }
+    },
+    {
+      "cell_id": 80,
+      "x": 0,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.093995101749897,
+        "vegetation": 0.06145796924829483,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.958647608757019,
+        "stagnant_water": 0.2408120334148407
+      }
+    },
+    {
+      "cell_id": 81,
+      "x": 120,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.028308823704719543,
+        "vegetation": 0.1394398808479309,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9352536797523499,
+        "stagnant_water": 0.22321660816669464
+      }
+    },
+    {
+      "cell_id": 82,
+      "x": 240,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.06593137234449387,
+        "vegetation": 0.08980350941419601,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9205895662307739,
+        "stagnant_water": 0.23592838644981384
+      }
+    },
+    {
+      "cell_id": 83,
+      "x": 360,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.4577205777168274,
+        "vegetation": 0.001357504865154624,
+        "shadow": 0.0,
+        "containers": 0.0,
+        "water_proximity": 0.9926295876502991,
+        "stagnant_water": 0.4104955792427063
+      }
+    },
+    {
+      "cell_id": 84,
+      "x": 480,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.26727941632270813,
+        "vegetation": 0.016558771952986717,
+        "shadow": 0.0033088235650211573,
+        "containers": 0.0,
+        "water_proximity": 0.954436182975769,
+        "stagnant_water": 0.3147974908351898
+      }
+    },
+    {
+      "cell_id": 85,
+      "x": 600,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.12818008661270142,
+        "shadow": 0.013480392284691334,
+        "containers": 0.0,
+        "water_proximity": 0.8202094435691833,
+        "stagnant_water": 0.21083305776119232
+      }
+    },
+    {
+      "cell_id": 86,
+      "x": 720,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.006495098117738962,
+        "vegetation": 0.18397538363933563,
+        "shadow": 0.05085784196853638,
+        "containers": 0.0,
+        "water_proximity": 0.9109381437301636,
+        "stagnant_water": 0.2236284464597702
+      }
+    },
+    {
+      "cell_id": 87,
+      "x": 840,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.11985789239406586,
+        "shadow": 0.0675245076417923,
+        "containers": 0.0,
+        "water_proximity": 0.8049925565719604,
+        "stagnant_water": 0.2121008038520813
+      }
+    },
+    {
+      "cell_id": 88,
+      "x": 960,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.02500000037252903,
+        "vegetation": 0.15076982975006104,
+        "shadow": 0.025122549384832382,
+        "containers": 0.0,
+        "water_proximity": 0.9351131916046143,
+        "stagnant_water": 0.2259034961462021
+      }
+    },
+    {
+      "cell_id": 89,
+      "x": 1080,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.034681372344493866,
+        "vegetation": 0.10049860924482346,
+        "shadow": 0.015563725493848324,
+        "containers": 0.0,
+        "water_proximity": 0.960925281047821,
+        "stagnant_water": 0.2199753373861313
+      }
+    },
+    {
+      "cell_id": 90,
+      "x": 1200,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.10354934632778168,
+        "shadow": 0.12757353484630585,
+        "containers": 0.0,
+        "water_proximity": 0.8935762047767639,
+        "stagnant_water": 0.2144467532634735
+      }
+    },
+    {
+      "cell_id": 91,
+      "x": 1320,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0783088207244873,
+        "vegetation": 0.2347523421049118,
+        "shadow": 0.08468136936426163,
+        "containers": 0.0,
+        "water_proximity": 0.9174694418907166,
+        "stagnant_water": 0.2596879005432129
+      }
+    },
+    {
+      "cell_id": 92,
+      "x": 1440,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.41934525966644287,
+        "shadow": 0.019117647781968117,
+        "containers": 0.0,
+        "water_proximity": 0.826586902141571,
+        "stagnant_water": 0.2523936629295349
+      }
+    },
+    {
+      "cell_id": 93,
+      "x": 1560,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.3436853289604187,
+        "shadow": 0.13333334028720856,
+        "containers": 0.0,
+        "water_proximity": 0.7102751135826111,
+        "stagnant_water": 0.25215113162994385
+      }
+    },
+    {
+      "cell_id": 94,
+      "x": 1680,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.4328714907169342,
+        "shadow": 0.17377451062202454,
+        "containers": 0.0,
+        "water_proximity": 0.7060629725456238,
+        "stagnant_water": 0.2679820954799652
+      }
+    },
+    {
+      "cell_id": 95,
+      "x": 1800,
+      "y": 340,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.3774281144142151,
+        "shadow": 0.03431372717022896,
+        "containers": 0.0,
+        "water_proximity": 0.583740770816803,
+        "stagnant_water": 0.24951517581939697
+      }
+    },
+    {
+      "cell_id": 96,
+      "x": 0,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.04215686395764351,
+        "vegetation": 0.16510413587093353,
+        "shadow": 0.0004901961074210703,
+        "containers": 0.0,
+        "water_proximity": 0.9547498226165771,
+        "stagnant_water": 0.22895027697086334
+      }
+    },
+    {
+      "cell_id": 97,
+      "x": 120,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.19506992399692535,
+        "shadow": 0.0003676470660138875,
+        "containers": 0.0,
+        "water_proximity": 0.9011894464492798,
+        "stagnant_water": 0.21931661665439606
+      }
+    },
+    {
+      "cell_id": 98,
+      "x": 240,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.03406862914562225,
+        "vegetation": 0.29122743010520935,
+        "shadow": 0.0062500000931322575,
+        "containers": 0.0,
+        "water_proximity": 0.9207131266593933,
+        "stagnant_water": 0.24401526153087616
+      }
+    },
+    {
+      "cell_id": 99,
+      "x": 360,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.10245098173618317,
+        "vegetation": 0.06535262614488602,
+        "shadow": 0.004779411945492029,
+        "containers": 0.0,
+        "water_proximity": 0.9803974628448486,
+        "stagnant_water": 0.22329463064670563
+      }
+    },
+    {
+      "cell_id": 100,
+      "x": 480,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.05539215728640556,
+        "vegetation": 0.06920310109853745,
+        "shadow": 0.008333333767950535,
+        "containers": 0.0,
+        "water_proximity": 0.9602232575416565,
+        "stagnant_water": 0.19820572435855865
+      }
+    },
+    {
+      "cell_id": 101,
+      "x": 600,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.11642156541347504,
+        "vegetation": 0.3738339841365814,
+        "shadow": 0.010906863026320934,
+        "containers": 0.0,
+        "water_proximity": 0.9551581740379333,
+        "stagnant_water": 0.2903016209602356
+      }
+    },
+    {
+      "cell_id": 102,
+      "x": 720,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.03394607827067375,
+        "vegetation": 0.4004742205142975,
+        "shadow": 0.04227941110730171,
+        "containers": 0.0,
+        "water_proximity": 0.9373282194137573,
+        "stagnant_water": 0.2631220817565918
+      }
+    },
+    {
+      "cell_id": 103,
+      "x": 840,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.10373316705226898,
+        "shadow": 0.03970588371157646,
+        "containers": 0.0,
+        "water_proximity": 0.8096170425415039,
+        "stagnant_water": 0.20761363208293915
+      }
+    },
+    {
+      "cell_id": 104,
+      "x": 960,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.009926470927894115,
+        "vegetation": 0.14019593596458435,
+        "shadow": 0.11899510025978088,
+        "containers": 0.0,
+        "water_proximity": 0.9271247982978821,
+        "stagnant_water": 0.225319966673851
+      }
+    },
+    {
+      "cell_id": 105,
+      "x": 1080,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.007352941203862429,
+        "vegetation": 0.0686149150133133,
+        "shadow": 0.18063725531101227,
+        "containers": 0.0,
+        "water_proximity": 0.93636554479599,
+        "stagnant_water": 0.2197820395231247
+      }
+    },
+    {
+      "cell_id": 106,
+      "x": 1200,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.19500307738780975,
+        "shadow": 0.08700980246067047,
+        "containers": 0.0,
+        "water_proximity": 0.8728980422019958,
+        "stagnant_water": 0.22507302463054657
+      }
+    },
+    {
+      "cell_id": 107,
+      "x": 1320,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.1040441170334816,
+        "vegetation": 0.3769971430301666,
+        "shadow": 0.035784315317869186,
+        "containers": 0.0,
+        "water_proximity": 0.9402083158493042,
+        "stagnant_water": 0.2863767147064209
+      }
+    },
+    {
+      "cell_id": 108,
+      "x": 1440,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.47168198227882385,
+        "shadow": 0.04522058740258217,
+        "containers": 0.0,
+        "water_proximity": 0.8526343107223511,
+        "stagnant_water": 0.2628159821033478
+      }
+    },
+    {
+      "cell_id": 109,
+      "x": 1560,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.48047885298728943,
+        "shadow": 0.15294118225574493,
+        "containers": 0.0,
+        "water_proximity": 0.5822674036026001,
+        "stagnant_water": 0.2744375467300415
+      }
+    },
+    {
+      "cell_id": 110,
+      "x": 1680,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.4566151797771454,
+        "shadow": 0.15012255311012268,
+        "containers": 0.0,
+        "water_proximity": 0.5130820870399475,
+        "stagnant_water": 0.2689973711967468
+      }
+    },
+    {
+      "cell_id": 111,
+      "x": 1800,
+      "y": 408,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.392998605966568,
+        "shadow": 0.21776960790157318,
+        "containers": 0.0,
+        "water_proximity": 0.41341879963874817,
+        "stagnant_water": 0.2686024308204651
+      }
+    },
+    {
+      "cell_id": 112,
+      "x": 0,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.026470588520169258,
+        "vegetation": 0.24128201603889465,
+        "shadow": 0.0024509804788976908,
+        "containers": 0.0,
+        "water_proximity": 0.9419190287590027,
+        "stagnant_water": 0.2355375438928604
+      }
+    },
+    {
+      "cell_id": 113,
+      "x": 120,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.39727872610092163,
+        "shadow": 0.005637255031615496,
+        "containers": 0.0,
+        "water_proximity": 0.8301789164543152,
+        "stagnant_water": 0.24553366005420685
+      }
+    },
+    {
+      "cell_id": 114,
+      "x": 240,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.01764705963432789,
+        "vegetation": 0.21941106021404266,
+        "shadow": 0.034681372344493866,
+        "containers": 0.0,
+        "water_proximity": 0.9454813599586487,
+        "stagnant_water": 0.2138175219297409
+      }
+    },
+    {
+      "cell_id": 115,
+      "x": 360,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.07242646813392639,
+        "vegetation": 0.1561698466539383,
+        "shadow": 0.036764707416296005,
+        "containers": 0.0,
+        "water_proximity": 0.9761855006217957,
+        "stagnant_water": 0.22245241701602936
+      }
+    },
+    {
+      "cell_id": 116,
+      "x": 480,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.017524510622024536,
+        "vegetation": 0.3429288864135742,
+        "shadow": 0.032107844948768616,
+        "containers": 0.0,
+        "water_proximity": 0.9568567872047424,
+        "stagnant_water": 0.23455362021923065
+      }
+    },
+    {
+      "cell_id": 117,
+      "x": 600,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.04289215803146362,
+        "vegetation": 0.31734326481819153,
+        "shadow": 0.03504902124404907,
+        "containers": 0.0,
+        "water_proximity": 0.9575201272964478,
+        "stagnant_water": 0.24255169928073883
+      }
+    },
+    {
+      "cell_id": 118,
+      "x": 720,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.14914216101169586,
+        "vegetation": 0.24710094928741455,
+        "shadow": 0.04289215803146362,
+        "containers": 0.0,
+        "water_proximity": 0.9726958870887756,
+        "stagnant_water": 0.28593283891677856
+      }
+    },
+    {
+      "cell_id": 119,
+      "x": 840,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.28219830989837646,
+        "shadow": 0.11225490272045135,
+        "containers": 0.0,
+        "water_proximity": 0.8668167591094971,
+        "stagnant_water": 0.2366393804550171
+      }
+    },
+    {
+      "cell_id": 120,
+      "x": 960,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.011642157100141048,
+        "vegetation": 0.19499614834785461,
+        "shadow": 0.0833333358168602,
+        "containers": 0.0,
+        "water_proximity": 0.938697099685669,
+        "stagnant_water": 0.23376652598381042
+      }
+    },
+    {
+      "cell_id": 121,
+      "x": 1080,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.02340686321258545,
+        "vegetation": 0.13871271908283234,
+        "shadow": 0.16544117033481598,
+        "containers": 0.0,
+        "water_proximity": 0.9411835670471191,
+        "stagnant_water": 0.23820379376411438
+      }
+    },
+    {
+      "cell_id": 122,
+      "x": 1200,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.39688214659690857,
+        "shadow": 0.013970588333904743,
+        "containers": 0.0,
+        "water_proximity": 0.8536727428436279,
+        "stagnant_water": 0.25102195143699646
+      }
+    },
+    {
+      "cell_id": 123,
+      "x": 1320,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.044607844203710556,
+        "vegetation": 0.45747411251068115,
+        "shadow": 0.10539215803146362,
+        "containers": 0.0,
+        "water_proximity": 0.9326441287994385,
+        "stagnant_water": 0.27779385447502136
+      }
+    },
+    {
+      "cell_id": 124,
+      "x": 1440,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2573592960834503,
+        "shadow": 0.2287990152835846,
+        "containers": 0.0,
+        "water_proximity": 0.7860463261604309,
+        "stagnant_water": 0.24003960192203522
+      }
+    },
+    {
+      "cell_id": 125,
+      "x": 1560,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.48340028524398804,
+        "shadow": 0.26335784792900085,
+        "containers": 0.0,
+        "water_proximity": 0.49358808994293213,
+        "stagnant_water": 0.2840940058231354
+      }
+    },
+    {
+      "cell_id": 126,
+      "x": 1680,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.32928726077079773,
+        "shadow": 0.46593138575553894,
+        "containers": 0.0,
+        "water_proximity": 0.3552645146846771,
+        "stagnant_water": 0.28067296743392944
+      }
+    },
+    {
+      "cell_id": 127,
+      "x": 1800,
+      "y": 476,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2964748740196228,
+        "shadow": 0.39338234066963196,
+        "containers": 0.0,
+        "water_proximity": 0.2675264775753021,
+        "stagnant_water": 0.2687978148460388
+      }
+    },
+    {
+      "cell_id": 128,
+      "x": 0,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.013112745247781277,
+        "vegetation": 0.16801810264587402,
+        "shadow": 0.005147058982402086,
+        "containers": 0.0,
+        "water_proximity": 0.9278993010520935,
+        "stagnant_water": 0.21040765941143036
+      }
+    },
+    {
+      "cell_id": 129,
+      "x": 120,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.3494025766849518,
+        "shadow": 0.012500000186264515,
+        "containers": 0.0,
+        "water_proximity": 0.8666032552719116,
+        "stagnant_water": 0.23508015275001526
+      }
+    },
+    {
+      "cell_id": 130,
+      "x": 240,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.13308823108673096,
+        "vegetation": 0.12380175292491913,
+        "shadow": 0.04227941110730171,
+        "containers": 0.0,
+        "water_proximity": 0.9781926274299622,
+        "stagnant_water": 0.2527991235256195
+      }
+    },
+    {
+      "cell_id": 131,
+      "x": 360,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.052328430116176605,
+        "vegetation": 0.12117738276720047,
+        "shadow": 0.06911765038967133,
+        "containers": 0.0,
+        "water_proximity": 0.9618245363235474,
+        "stagnant_water": 0.21463969349861145
+      }
+    },
+    {
+      "cell_id": 132,
+      "x": 480,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.013602941296994686,
+        "vegetation": 0.37950780987739563,
+        "shadow": 0.1405637264251709,
+        "containers": 0.0,
+        "water_proximity": 0.9276315569877625,
+        "stagnant_water": 0.24709658324718475
+      }
+    },
+    {
+      "cell_id": 133,
+      "x": 600,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.18321079015731812,
+        "vegetation": 0.23734405636787415,
+        "shadow": 0.17303921282291412,
+        "containers": 0.0,
+        "water_proximity": 0.972044050693512,
+        "stagnant_water": 0.305248886346817
+      }
+    },
+    {
+      "cell_id": 134,
+      "x": 720,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.3223039209842682,
+        "vegetation": 0.17263902723789215,
+        "shadow": 0.14350490272045135,
+        "containers": 0.0,
+        "water_proximity": 0.9810652136802673,
+        "stagnant_water": 0.3651641309261322
+      }
+    },
+    {
+      "cell_id": 135,
+      "x": 840,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.17401960492134094,
+        "vegetation": 0.2654403746128082,
+        "shadow": 0.16458334028720856,
+        "containers": 0.0,
+        "water_proximity": 0.9515810608863831,
+        "stagnant_water": 0.3172033429145813
+      }
+    },
+    {
+      "cell_id": 136,
+      "x": 960,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.5762255191802979,
+        "vegetation": 0.09234480559825897,
+        "shadow": 0.09448529779911041,
+        "containers": 0.0,
+        "water_proximity": 0.990708589553833,
+        "stagnant_water": 0.48460397124290466
+      }
+    },
+    {
+      "cell_id": 137,
+      "x": 1080,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.5852941274642944,
+        "vegetation": 0.10499424487352371,
+        "shadow": 0.04289215803146362,
+        "containers": 0.0,
+        "water_proximity": 0.9892188906669617,
+        "stagnant_water": 0.49000638723373413
+      }
+    },
+    {
+      "cell_id": 138,
+      "x": 1200,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.09779411554336548,
+        "vegetation": 0.5266266465187073,
+        "shadow": 0.0936274528503418,
+        "containers": 0.0,
+        "water_proximity": 0.9573216438293457,
+        "stagnant_water": 0.3120573163032532
+      }
+    },
+    {
+      "cell_id": 139,
+      "x": 1320,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.005269607994705439,
+        "vegetation": 0.44311919808387756,
+        "shadow": 0.25796568393707275,
+        "containers": 0.0,
+        "water_proximity": 0.9023799896240234,
+        "stagnant_water": 0.2707647979259491
+      }
+    },
+    {
+      "cell_id": 140,
+      "x": 1440,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2932398021221161,
+        "shadow": 0.4689950942993164,
+        "containers": 0.0,
+        "water_proximity": 0.8030235171318054,
+        "stagnant_water": 0.2720082104206085
+      }
+    },
+    {
+      "cell_id": 141,
+      "x": 1560,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.40261489152908325,
+        "shadow": 0.2704656720161438,
+        "containers": 0.0,
+        "water_proximity": 0.5147979259490967,
+        "stagnant_water": 0.27271872758865356
+      }
+    },
+    {
+      "cell_id": 142,
+      "x": 1680,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.14751030504703522,
+        "shadow": 0.7556372284889221,
+        "containers": 0.0,
+        "water_proximity": 0.4871213436126709,
+        "stagnant_water": 0.2885378897190094
+      }
+    },
+    {
+      "cell_id": 143,
+      "x": 1800,
+      "y": 544,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2950069308280945,
+        "shadow": 0.25735294818878174,
+        "containers": 0.0,
+        "water_proximity": 0.3680315911769867,
+        "stagnant_water": 0.25592783093452454
+      }
+    },
+    {
+      "cell_id": 144,
+      "x": 0,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.007843137718737125,
+        "vegetation": 0.12796050310134888,
+        "shadow": 0.02401960827410221,
+        "containers": 0.0,
+        "water_proximity": 0.9030406475067139,
+        "stagnant_water": 0.2068760246038437
+      }
+    },
+    {
+      "cell_id": 145,
+      "x": 120,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.011642157100141048,
+        "vegetation": 0.13300883769989014,
+        "shadow": 0.14362744987010956,
+        "containers": 0.0,
+        "water_proximity": 0.9030289053916931,
+        "stagnant_water": 0.21840083599090576
+      }
+    },
+    {
+      "cell_id": 146,
+      "x": 240,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.026838235557079315,
+        "vegetation": 0.21408379077911377,
+        "shadow": 0.09595588594675064,
+        "containers": 0.0,
+        "water_proximity": 0.955742597579956,
+        "stagnant_water": 0.23094630241394043
+      }
+    },
+    {
+      "cell_id": 147,
+      "x": 360,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2360292673110962,
+        "shadow": 0.21041665971279144,
+        "containers": 0.0,
+        "water_proximity": 0.8584494590759277,
+        "stagnant_water": 0.2322528064250946
+      }
+    },
+    {
+      "cell_id": 148,
+      "x": 480,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.35846638679504395,
+        "shadow": 0.13210783898830414,
+        "containers": 0.0,
+        "water_proximity": 0.8050777316093445,
+        "stagnant_water": 0.2454301416873932
+      }
+    },
+    {
+      "cell_id": 149,
+      "x": 600,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.09754902124404907,
+        "vegetation": 0.21475940942764282,
+        "shadow": 0.3077206015586853,
+        "containers": 0.0,
+        "water_proximity": 0.9632620811462402,
+        "stagnant_water": 0.2782829999923706
+      }
+    },
+    {
+      "cell_id": 150,
+      "x": 720,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.13296568393707275,
+        "vegetation": 0.1675557792186737,
+        "shadow": 0.17009803652763367,
+        "containers": 0.0,
+        "water_proximity": 0.9673245549201965,
+        "stagnant_water": 0.2804489731788635
+      }
+    },
+    {
+      "cell_id": 151,
+      "x": 840,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.4060049057006836,
+        "vegetation": 0.10409116744995117,
+        "shadow": 0.04950980469584465,
+        "containers": 0.0,
+        "water_proximity": 0.9818435311317444,
+        "stagnant_water": 0.4027750492095947
+      }
+    },
+    {
+      "cell_id": 152,
+      "x": 960,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.22046568989753723,
+        "vegetation": 0.024100540205836296,
+        "shadow": 0.19350489974021912,
+        "containers": 0.0,
+        "water_proximity": 0.9814106822013855,
+        "stagnant_water": 0.31341084837913513
+      }
+    },
+    {
+      "cell_id": 153,
+      "x": 1080,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.21139705181121826,
+        "vegetation": 0.2502301037311554,
+        "shadow": 0.16017156839370728,
+        "containers": 0.0,
+        "water_proximity": 0.9692140221595764,
+        "stagnant_water": 0.33326414227485657
+      }
+    },
+    {
+      "cell_id": 154,
+      "x": 1200,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.35612890124320984,
+        "shadow": 0.49154412746429443,
+        "containers": 0.0,
+        "water_proximity": 0.8715842962265015,
+        "stagnant_water": 0.27689945697784424
+      }
+    },
+    {
+      "cell_id": 155,
+      "x": 1320,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.3354586064815521,
+        "shadow": 0.2453431338071823,
+        "containers": 0.0,
+        "water_proximity": 0.7435617446899414,
+        "stagnant_water": 0.23882874846458435
+      }
+    },
+    {
+      "cell_id": 156,
+      "x": 1440,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.26749101281166077,
+        "shadow": 0.3541666567325592,
+        "containers": 0.0,
+        "water_proximity": 0.6788239479064941,
+        "stagnant_water": 0.25529491901397705
+      }
+    },
+    {
+      "cell_id": 157,
+      "x": 1560,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2830168604850769,
+        "shadow": 0.33615195751190186,
+        "containers": 0.0,
+        "water_proximity": 0.596695065498352,
+        "stagnant_water": 0.2597655951976776
+      }
+    },
+    {
+      "cell_id": 158,
+      "x": 1680,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2416590005159378,
+        "shadow": 0.5165441036224365,
+        "containers": 0.0,
+        "water_proximity": 0.6785660982131958,
+        "stagnant_water": 0.27418652176856995
+      }
+    },
+    {
+      "cell_id": 159,
+      "x": 1800,
+      "y": 612,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.29410600662231445,
+        "shadow": 0.07169117778539658,
+        "containers": 0.0,
+        "water_proximity": 0.5056582689285278,
+        "stagnant_water": 0.23870700597763062
+      }
+    },
+    {
+      "cell_id": 160,
+      "x": 0,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.13245676457881927,
+        "shadow": 0.08786764740943909,
+        "containers": 0.0,
+        "water_proximity": 0.7589305639266968,
+        "stagnant_water": 0.21358071267604828
+      }
+    },
+    {
+      "cell_id": 161,
+      "x": 120,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.021568628028035164,
+        "vegetation": 0.15614263713359833,
+        "shadow": 0.055514704436063766,
+        "containers": 0.0,
+        "water_proximity": 0.9183433651924133,
+        "stagnant_water": 0.22454240918159485
+      }
+    },
+    {
+      "cell_id": 162,
+      "x": 240,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.014460784383118153,
+        "vegetation": 0.2046716958284378,
+        "shadow": 0.2705882489681244,
+        "containers": 0.0,
+        "water_proximity": 0.9508047103881836,
+        "stagnant_water": 0.24550405144691467
+      }
+    },
+    {
+      "cell_id": 163,
+      "x": 360,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.24995391070842743,
+        "shadow": 0.2801470458507538,
+        "containers": 0.0,
+        "water_proximity": 0.8402621150016785,
+        "stagnant_water": 0.25061696767807007
+      }
+    },
+    {
+      "cell_id": 164,
+      "x": 480,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.30822858214378357,
+        "shadow": 0.4279411733150482,
+        "containers": 0.0,
+        "water_proximity": 0.8074902296066284,
+        "stagnant_water": 0.2616560161113739
+      }
+    },
+    {
+      "cell_id": 165,
+      "x": 600,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.35919392108917236,
+        "shadow": 0.3013480305671692,
+        "containers": 0.0,
+        "water_proximity": 0.926585853099823,
+        "stagnant_water": 0.2572900652885437
+      }
+    },
+    {
+      "cell_id": 166,
+      "x": 720,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.07634803652763367,
+        "vegetation": 0.16096621751785278,
+        "shadow": 0.18357843160629272,
+        "containers": 0.0,
+        "water_proximity": 0.9489481449127197,
+        "stagnant_water": 0.25943607091903687
+      }
+    },
+    {
+      "cell_id": 167,
+      "x": 840,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.2139705866575241,
+        "vegetation": 0.1501316875219345,
+        "shadow": 0.21703431010246277,
+        "containers": 0.0,
+        "water_proximity": 0.9699283242225647,
+        "stagnant_water": 0.32933637499809265
+      }
+    },
+    {
+      "cell_id": 168,
+      "x": 960,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.12291666865348816,
+        "vegetation": 0.09771263599395752,
+        "shadow": 0.5297794342041016,
+        "containers": 0.0,
+        "water_proximity": 0.9628032445907593,
+        "stagnant_water": 0.3143249452114105
+      }
+    },
+    {
+      "cell_id": 169,
+      "x": 1080,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.007843137718737125,
+        "vegetation": 0.24069340527057648,
+        "shadow": 0.4530637264251709,
+        "containers": 0.0,
+        "water_proximity": 0.8954861164093018,
+        "stagnant_water": 0.26909756660461426
+      }
+    },
+    {
+      "cell_id": 170,
+      "x": 1200,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.20426002144813538,
+        "shadow": 0.5557597875595093,
+        "containers": 0.0,
+        "water_proximity": 0.7696840167045593,
+        "stagnant_water": 0.2564908564090729
+      }
+    },
+    {
+      "cell_id": 171,
+      "x": 1320,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.369984894990921,
+        "shadow": 0.42500001192092896,
+        "containers": 0.0,
+        "water_proximity": 0.5802897214889526,
+        "stagnant_water": 0.2722996771335602
+      }
+    },
+    {
+      "cell_id": 172,
+      "x": 1440,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.10093551129102707,
+        "shadow": 0.6339460611343384,
+        "containers": 0.0,
+        "water_proximity": 0.5680248737335205,
+        "stagnant_water": 0.258422315120697
+      }
+    },
+    {
+      "cell_id": 173,
+      "x": 1560,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.24113735556602478,
+        "shadow": 0.41360294818878174,
+        "containers": 0.0,
+        "water_proximity": 0.7206876277923584,
+        "stagnant_water": 0.260821670293808
+      }
+    },
+    {
+      "cell_id": 174,
+      "x": 1680,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.3874960243701935,
+        "shadow": 0.09705882519483566,
+        "containers": 0.0,
+        "water_proximity": 0.850745439529419,
+        "stagnant_water": 0.25278452038764954
+      }
+    },
+    {
+      "cell_id": 175,
+      "x": 1800,
+      "y": 680,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.34702327847480774,
+        "shadow": 0.12316176295280457,
+        "containers": 0.0,
+        "water_proximity": 0.6136131286621094,
+        "stagnant_water": 0.2513767182826996
+      }
+    },
+    {
+      "cell_id": 176,
+      "x": 0,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.1339135617017746,
+        "shadow": 0.2031862735748291,
+        "containers": 0.0,
+        "water_proximity": 0.6859272122383118,
+        "stagnant_water": 0.22510918974876404
+      }
+    },
+    {
+      "cell_id": 177,
+      "x": 120,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.16278953850269318,
+        "shadow": 0.37818628549575806,
+        "containers": 0.0,
+        "water_proximity": 0.8707643747329712,
+        "stagnant_water": 0.24114301800727844
+      }
+    },
+    {
+      "cell_id": 178,
+      "x": 240,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.018014706671237946,
+        "vegetation": 0.17812220752239227,
+        "shadow": 0.2453431338071823,
+        "containers": 0.0,
+        "water_proximity": 0.9401495456695557,
+        "stagnant_water": 0.2467079907655716
+      }
+    },
+    {
+      "cell_id": 179,
+      "x": 360,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.2072857916355133,
+        "shadow": 0.36188724637031555,
+        "containers": 0.0,
+        "water_proximity": 0.9137499332427979,
+        "stagnant_water": 0.24924612045288086
+      }
+    },
+    {
+      "cell_id": 180,
+      "x": 480,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.46251171827316284,
+        "shadow": 0.2857843041419983,
+        "containers": 0.0,
+        "water_proximity": 0.8351725339889526,
+        "stagnant_water": 0.27955368161201477
+      }
+    },
+    {
+      "cell_id": 181,
+      "x": 600,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.3642807900905609,
+        "shadow": 0.27352941036224365,
+        "containers": 0.0,
+        "water_proximity": 0.8986933827400208,
+        "stagnant_water": 0.2551375925540924
+      }
+    },
+    {
+      "cell_id": 182,
+      "x": 720,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.008823529817163944,
+        "vegetation": 0.2942107915878296,
+        "shadow": 0.249509796500206,
+        "containers": 0.0,
+        "water_proximity": 0.8783449530601501,
+        "stagnant_water": 0.2523985207080841
+      }
+    },
+    {
+      "cell_id": 183,
+      "x": 840,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.08639705926179886,
+        "vegetation": 0.2973581850528717,
+        "shadow": 0.11654412001371384,
+        "containers": 0.0,
+        "water_proximity": 0.9526172280311584,
+        "stagnant_water": 0.27824175357818604
+      }
+    },
+    {
+      "cell_id": 184,
+      "x": 960,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.05110293999314308,
+        "vegetation": 0.1278689205646515,
+        "shadow": 0.5479166507720947,
+        "containers": 0.0,
+        "water_proximity": 0.9399194121360779,
+        "stagnant_water": 0.2817217707633972
+      }
+    },
+    {
+      "cell_id": 185,
+      "x": 1080,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.00428921589627862,
+        "vegetation": 0.0653347596526146,
+        "shadow": 0.6487745046615601,
+        "containers": 0.0,
+        "water_proximity": 0.9229922890663147,
+        "stagnant_water": 0.2586943507194519
+      }
+    },
+    {
+      "cell_id": 186,
+      "x": 1200,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.2784182131290436,
+        "shadow": 0.5488970875740051,
+        "containers": 0.0,
+        "water_proximity": 0.8336211442947388,
+        "stagnant_water": 0.2760857939720154
+      }
+    },
+    {
+      "cell_id": 187,
+      "x": 1320,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.23608368635177612,
+        "shadow": 0.6558823585510254,
+        "containers": 0.0,
+        "water_proximity": 0.5888525247573853,
+        "stagnant_water": 0.27548661828041077
+      }
+    },
+    {
+      "cell_id": 188,
+      "x": 1440,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.13434357941150665,
+        "shadow": 0.6817402243614197,
+        "containers": 0.0,
+        "water_proximity": 0.6581408381462097,
+        "stagnant_water": 0.27012890577316284
+      }
+    },
+    {
+      "cell_id": 189,
+      "x": 1560,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.29583296179771423,
+        "shadow": 0.2921568751335144,
+        "containers": 0.0,
+        "water_proximity": 0.8656517863273621,
+        "stagnant_water": 0.25944074988365173
+      }
+    },
+    {
+      "cell_id": 190,
+      "x": 1680,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.00428921589627862,
+        "vegetation": 0.33625417947769165,
+        "shadow": 0.027818627655506134,
+        "containers": 0.0,
+        "water_proximity": 0.8843997716903687,
+        "stagnant_water": 0.24104733765125275
+      }
+    },
+    {
+      "cell_id": 191,
+      "x": 1800,
+      "y": 748,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.32698121666908264,
+        "shadow": 0.2537990212440491,
+        "containers": 0.0,
+        "water_proximity": 0.7384408712387085,
+        "stagnant_water": 0.2626182436943054
+      }
+    },
+    {
+      "cell_id": 192,
+      "x": 0,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.14244914054870605,
+        "shadow": 0.24338234961032867,
+        "containers": 0.0,
+        "water_proximity": 0.7065533995628357,
+        "stagnant_water": 0.23181188106536865
+      }
+    },
+    {
+      "cell_id": 193,
+      "x": 120,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.08104220777750015,
+        "shadow": 0.4180147051811218,
+        "containers": 0.0,
+        "water_proximity": 0.8877366781234741,
+        "stagnant_water": 0.23825758695602417
+      }
+    },
+    {
+      "cell_id": 194,
+      "x": 240,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.09175383299589157,
+        "shadow": 0.41372549533843994,
+        "containers": 0.0,
+        "water_proximity": 0.8149539828300476,
+        "stagnant_water": 0.23887597024440765
+      }
+    },
+    {
+      "cell_id": 195,
+      "x": 360,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.161420539021492,
+        "shadow": 0.33664214611053467,
+        "containers": 0.0,
+        "water_proximity": 0.8074634671211243,
+        "stagnant_water": 0.23879173398017883
+      }
+    },
+    {
+      "cell_id": 196,
+      "x": 480,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.25091320276260376,
+        "shadow": 0.33602941036224365,
+        "containers": 0.0,
+        "water_proximity": 0.8872876763343811,
+        "stagnant_water": 0.2587193250656128
+      }
+    },
+    {
+      "cell_id": 197,
+      "x": 600,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.007598039228469133,
+        "vegetation": 0.32040268182754517,
+        "shadow": 0.22794117033481598,
+        "containers": 0.0,
+        "water_proximity": 0.8468359112739563,
+        "stagnant_water": 0.25846967101097107
+      }
+    },
+    {
+      "cell_id": 198,
+      "x": 720,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.05526960641145706,
+        "vegetation": 0.31696853041648865,
+        "shadow": 0.17034313082695007,
+        "containers": 0.0,
+        "water_proximity": 0.9321750998497009,
+        "stagnant_water": 0.2740895450115204
+      }
+    },
+    {
+      "cell_id": 199,
+      "x": 840,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.012622549198567867,
+        "vegetation": 0.27178746461868286,
+        "shadow": 0.11544117331504822,
+        "containers": 0.0,
+        "water_proximity": 0.9043756723403931,
+        "stagnant_water": 0.2344382256269455
+      }
+    },
+    {
+      "cell_id": 200,
+      "x": 960,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.015931373462080956,
+        "vegetation": 0.08034054934978485,
+        "shadow": 0.5208333134651184,
+        "containers": 0.0,
+        "water_proximity": 0.9279018044471741,
+        "stagnant_water": 0.2556777000427246
+      }
+    },
+    {
+      "cell_id": 201,
+      "x": 1080,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0,
+        "shadow": 0.8232843279838562,
+        "containers": 0.0,
+        "water_proximity": 0.813522458076477,
+        "stagnant_water": 0.27278950810432434
+      }
+    },
+    {
+      "cell_id": 202,
+      "x": 1200,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.09915797412395477,
+        "shadow": 0.79313725233078,
+        "containers": 0.0,
+        "water_proximity": 0.7618709802627563,
+        "stagnant_water": 0.2784774601459503
+      }
+    },
+    {
+      "cell_id": 203,
+      "x": 1320,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.19766369462013245,
+        "shadow": 0.6730391979217529,
+        "containers": 0.0,
+        "water_proximity": 0.7165092825889587,
+        "stagnant_water": 0.27245280146598816
+      }
+    },
+    {
+      "cell_id": 204,
+      "x": 1440,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.18624281883239746,
+        "shadow": 0.6203431487083435,
+        "containers": 0.0,
+        "water_proximity": 0.8120450973510742,
+        "stagnant_water": 0.2708882987499237
+      }
+    },
+    {
+      "cell_id": 205,
+      "x": 1560,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.009068627841770649,
+        "vegetation": 0.32323572039604187,
+        "shadow": 0.0992647036910057,
+        "containers": 0.0,
+        "water_proximity": 0.9285239577293396,
+        "stagnant_water": 0.24505643546581268
+      }
+    },
+    {
+      "cell_id": 206,
+      "x": 1680,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.31766295433044434,
+        "shadow": 0.19056372344493866,
+        "containers": 0.0,
+        "water_proximity": 0.8869261741638184,
+        "stagnant_water": 0.24969403445720673
+      }
+    },
+    {
+      "cell_id": 207,
+      "x": 1800,
+      "y": 816,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.007352941203862429,
+        "vegetation": 0.3426613509654999,
+        "shadow": 0.1984068602323532,
+        "containers": 0.0,
+        "water_proximity": 0.8884857892990112,
+        "stagnant_water": 0.26214420795440674
+      }
+    },
+    {
+      "cell_id": 208,
+      "x": 0,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.015368867665529251,
+        "shadow": 0.5488970875740051,
+        "containers": 0.0,
+        "water_proximity": 0.726717472076416,
+        "stagnant_water": 0.2501146197319031
+      }
+    },
+    {
+      "cell_id": 209,
+      "x": 120,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.10672862082719803,
+        "shadow": 0.24215686321258545,
+        "containers": 0.0,
+        "water_proximity": 0.7816508412361145,
+        "stagnant_water": 0.23011820018291473
+      }
+    },
+    {
+      "cell_id": 210,
+      "x": 240,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.131569504737854,
+        "shadow": 0.3432598114013672,
+        "containers": 0.0,
+        "water_proximity": 0.6370648145675659,
+        "stagnant_water": 0.24201807379722595
+      }
+    },
+    {
+      "cell_id": 211,
+      "x": 360,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.3608357906341553,
+        "shadow": 0.11593136936426163,
+        "containers": 0.0,
+        "water_proximity": 0.6487659215927124,
+        "stagnant_water": 0.2529856860637665
+      }
+    },
+    {
+      "cell_id": 212,
+      "x": 480,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.3700198829174042,
+        "shadow": 0.053308822214603424,
+        "containers": 0.0,
+        "water_proximity": 0.7413935661315918,
+        "stagnant_water": 0.24838466942310333
+      }
+    },
+    {
+      "cell_id": 213,
+      "x": 600,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.020220588892698288,
+        "vegetation": 0.22236905992031097,
+        "shadow": 0.46556371450424194,
+        "containers": 0.0,
+        "water_proximity": 0.8349440693855286,
+        "stagnant_water": 0.2778574824333191
+      }
+    },
+    {
+      "cell_id": 214,
+      "x": 720,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.20540104806423187,
+        "shadow": 0.3296568691730499,
+        "containers": 0.0,
+        "water_proximity": 0.8597997426986694,
+        "stagnant_water": 0.24770385026931763
+      }
+    },
+    {
+      "cell_id": 215,
+      "x": 840,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.1862952709197998,
+        "shadow": 0.12352941185235977,
+        "containers": 0.0,
+        "water_proximity": 0.8324146866798401,
+        "stagnant_water": 0.218720942735672
+      }
+    },
+    {
+      "cell_id": 216,
+      "x": 960,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.09791667014360428,
+        "vegetation": 0.09493572264909744,
+        "shadow": 0.6971813440322876,
+        "containers": 0.0,
+        "water_proximity": 0.9563874006271362,
+        "stagnant_water": 0.32241037487983704
+      }
+    },
+    {
+      "cell_id": 217,
+      "x": 1080,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.011642157100141048,
+        "vegetation": 1.8656145517326195e-09,
+        "shadow": 0.8908088207244873,
+        "containers": 0.0,
+        "water_proximity": 0.8611264824867249,
+        "stagnant_water": 0.2875951826572418
+      }
+    },
+    {
+      "cell_id": 218,
+      "x": 1200,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.020485371351242065,
+        "shadow": 0.7761029601097107,
+        "containers": 0.0,
+        "water_proximity": 0.8525571227073669,
+        "stagnant_water": 0.26871392130851746
+      }
+    },
+    {
+      "cell_id": 219,
+      "x": 1320,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.11488248407840729,
+        "shadow": 0.7985293865203857,
+        "containers": 0.0,
+        "water_proximity": 0.8386993408203125,
+        "stagnant_water": 0.2858867645263672
+      }
+    },
+    {
+      "cell_id": 220,
+      "x": 1440,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.03419117629528046,
+        "vegetation": 0.304781049489975,
+        "shadow": 0.333455890417099,
+        "containers": 0.0,
+        "water_proximity": 0.9365068674087524,
+        "stagnant_water": 0.27796703577041626
+      }
+    },
+    {
+      "cell_id": 221,
+      "x": 1560,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0470588244497776,
+        "vegetation": 0.19398288428783417,
+        "shadow": 0.35257354378700256,
+        "containers": 0.0,
+        "water_proximity": 0.9522846937179565,
+        "stagnant_water": 0.27037498354911804
+      }
+    },
+    {
+      "cell_id": 222,
+      "x": 1680,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.042401961982250214,
+        "vegetation": 0.44302961230278015,
+        "shadow": 0.12169117480516434,
+        "containers": 0.0,
+        "water_proximity": 0.9149715900421143,
+        "stagnant_water": 0.2829497158527374
+      }
+    },
+    {
+      "cell_id": 223,
+      "x": 1800,
+      "y": 884,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2659173607826233,
+        "shadow": 0.3901960849761963,
+        "containers": 0.0,
+        "water_proximity": 0.8522455096244812,
+        "stagnant_water": 0.26604658365249634
+      }
+    },
+    {
+      "cell_id": 224,
+      "x": 0,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.16101254522800446,
+        "shadow": 0.15882353484630585,
+        "containers": 0.0,
+        "water_proximity": 0.8138287663459778,
+        "stagnant_water": 0.22991536557674408
+      }
+    },
+    {
+      "cell_id": 225,
+      "x": 120,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.16603563725948334,
+        "shadow": 0.21544118225574493,
+        "containers": 0.0,
+        "water_proximity": 0.8334602117538452,
+        "stagnant_water": 0.2355995774269104
+      }
+    },
+    {
+      "cell_id": 226,
+      "x": 240,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.25589945912361145,
+        "shadow": 0.09681372344493866,
+        "containers": 0.0,
+        "water_proximity": 0.5184282064437866,
+        "stagnant_water": 0.23605062067508698
+      }
+    },
+    {
+      "cell_id": 227,
+      "x": 360,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2353094220161438,
+        "shadow": 0.23713235557079315,
+        "containers": 0.0,
+        "water_proximity": 0.4822697341442108,
+        "stagnant_water": 0.24805504083633423
+      }
+    },
+    {
+      "cell_id": 228,
+      "x": 480,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.13361762464046478,
+        "shadow": 0.3957107961177826,
+        "containers": 0.0,
+        "water_proximity": 0.5616906881332397,
+        "stagnant_water": 0.24725495278835297
+      }
+    },
+    {
+      "cell_id": 229,
+      "x": 600,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.2538943588733673,
+        "shadow": 0.27377450466156006,
+        "containers": 0.0,
+        "water_proximity": 0.7155084609985352,
+        "stagnant_water": 0.25171583890914917
+      }
+    },
+    {
+      "cell_id": 230,
+      "x": 720,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.2451782077550888,
+        "shadow": 0.28406861424446106,
+        "containers": 0.0,
+        "water_proximity": 0.898297905921936,
+        "stagnant_water": 0.25373828411102295
+      }
+    },
+    {
+      "cell_id": 231,
+      "x": 840,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.19399817287921906,
+        "shadow": 0.14963234961032867,
+        "containers": 0.0,
+        "water_proximity": 0.7592769265174866,
+        "stagnant_water": 0.22998225688934326
+      }
+    },
+    {
+      "cell_id": 232,
+      "x": 960,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0992647036910057,
+        "vegetation": 0.12236753851175308,
+        "shadow": 0.3748774528503418,
+        "containers": 0.0,
+        "water_proximity": 0.9527352452278137,
+        "stagnant_water": 0.28338927030563354
+      }
+    },
+    {
+      "cell_id": 233,
+      "x": 1080,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.08137255162000656,
+        "vegetation": 1.2701607374765445e-06,
+        "shadow": 0.978063702583313,
+        "containers": 0.0,
+        "water_proximity": 0.9105665683746338,
+        "stagnant_water": 0.33429476618766785
+      }
+    },
+    {
+      "cell_id": 234,
+      "x": 1200,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.03860294073820114,
+        "vegetation": 0.0004136203497182578,
+        "shadow": 0.7520833611488342,
+        "containers": 0.0,
+        "water_proximity": 0.901732325553894,
+        "stagnant_water": 0.28501617908477783
+      }
+    },
+    {
+      "cell_id": 235,
+      "x": 1320,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.003921568859368563,
+        "vegetation": 0.2204839587211609,
+        "shadow": 0.46213236451148987,
+        "containers": 0.0,
+        "water_proximity": 0.860355019569397,
+        "stagnant_water": 0.26858845353126526
+      }
+    },
+    {
+      "cell_id": 236,
+      "x": 1440,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0049019609577953815,
+        "vegetation": 0.26262402534484863,
+        "shadow": 0.5479166507720947,
+        "containers": 0.0,
+        "water_proximity": 0.8858222961425781,
+        "stagnant_water": 0.283923864364624
+      }
+    },
+    {
+      "cell_id": 237,
+      "x": 1560,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.0034313725773245096,
+        "vegetation": 0.13021285831928253,
+        "shadow": 0.48627451062202454,
+        "containers": 0.0,
+        "water_proximity": 0.8994956612586975,
+        "stagnant_water": 0.2543902099132538
+      }
+    },
+    {
+      "cell_id": 238,
+      "x": 1680,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.006862745154649019,
+        "vegetation": 0.16461579501628876,
+        "shadow": 0.45588234066963196,
+        "containers": 0.0,
+        "water_proximity": 0.9202603101730347,
+        "stagnant_water": 0.2616714835166931
+      }
+    },
+    {
+      "cell_id": 239,
+      "x": 1800,
+      "y": 952,
+      "width": 120,
+      "height": 68,
+      "features": {
+        "water": 0.002573529491201043,
+        "vegetation": 0.29384246468544006,
+        "shadow": 0.2129901945590973,
+        "containers": 0.0,
+        "water_proximity": 0.8657343983650208,
+        "stagnant_water": 0.25505149364471436
+      }
+    },
+    {
+      "cell_id": 240,
+      "x": 0,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.003888888983055949,
+        "vegetation": 0.12531812489032745,
+        "shadow": 0.05944444611668587,
+        "containers": 0.0,
+        "water_proximity": 0.8290295600891113,
+        "stagnant_water": 0.21735744178295135
+      }
+    },
+    {
+      "cell_id": 241,
+      "x": 120,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0055555556900799274,
+        "vegetation": 0.11670732498168945,
+        "shadow": 0.21236111223697662,
+        "containers": 0.0,
+        "water_proximity": 0.8345015645027161,
+        "stagnant_water": 0.23169133067131042
+      }
+    },
+    {
+      "cell_id": 242,
+      "x": 240,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.11843147873878479,
+        "shadow": 0.24819444119930267,
+        "containers": 0.0,
+        "water_proximity": 0.4985221326351166,
+        "stagnant_water": 0.2315910905599594
+      }
+    },
+    {
+      "cell_id": 243,
+      "x": 360,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.0644913837313652,
+        "shadow": 0.5758333206176758,
+        "containers": 0.0,
+        "water_proximity": 0.3272334039211273,
+        "stagnant_water": 0.2605600357055664
+      }
+    },
+    {
+      "cell_id": 244,
+      "x": 480,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.040976639837026596,
+        "shadow": 0.6419444680213928,
+        "containers": 0.0,
+        "water_proximity": 0.3989328444004059,
+        "stagnant_water": 0.2595902681350708
+      }
+    },
+    {
+      "cell_id": 245,
+      "x": 600,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.22328002750873566,
+        "shadow": 0.29402777552604675,
+        "containers": 0.0,
+        "water_proximity": 0.6392297744750977,
+        "stagnant_water": 0.2518903315067291
+      }
+    },
+    {
+      "cell_id": 246,
+      "x": 720,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.21952585875988007,
+        "shadow": 0.3068055510520935,
+        "containers": 0.0,
+        "water_proximity": 0.8283848166465759,
+        "stagnant_water": 0.2514341175556183
+      }
+    },
+    {
+      "cell_id": 247,
+      "x": 840,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.25883522629737854,
+        "shadow": 0.25361111760139465,
+        "containers": 0.0,
+        "water_proximity": 0.7002062797546387,
+        "stagnant_water": 0.25241759419441223
+      }
+    },
+    {
+      "cell_id": 248,
+      "x": 960,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.09059031307697296,
+        "shadow": 0.17499999701976776,
+        "containers": 0.0,
+        "water_proximity": 0.8542436957359314,
+        "stagnant_water": 0.21639205515384674
+      }
+    },
+    {
+      "cell_id": 249,
+      "x": 1080,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.1331944465637207,
+        "vegetation": 0.0,
+        "shadow": 0.8859722018241882,
+        "containers": 0.0,
+        "water_proximity": 0.9357168078422546,
+        "stagnant_water": 0.34724918007850647
+      }
+    },
+    {
+      "cell_id": 250,
+      "x": 1200,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.07000000029802322,
+        "vegetation": 0.0001522489037597552,
+        "shadow": 0.589722216129303,
+        "containers": 0.0,
+        "water_proximity": 0.8811973929405212,
+        "stagnant_water": 0.2871282994747162
+      }
+    },
+    {
+      "cell_id": 251,
+      "x": 1320,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.10305555909872055,
+        "vegetation": 0.10047654807567596,
+        "shadow": 0.5095833539962769,
+        "containers": 0.0,
+        "water_proximity": 0.9070465564727783,
+        "stagnant_water": 0.30665385723114014
+      }
+    },
+    {
+      "cell_id": 252,
+      "x": 1440,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.09923695027828217,
+        "shadow": 0.7400000095367432,
+        "containers": 0.0,
+        "water_proximity": 0.7529034614562988,
+        "stagnant_water": 0.27701741456985474
+      }
+    },
+    {
+      "cell_id": 253,
+      "x": 1560,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.011666666716337204,
+        "vegetation": 0.1349330097436905,
+        "shadow": 0.49097222089767456,
+        "containers": 0.0,
+        "water_proximity": 0.9167183637619019,
+        "stagnant_water": 0.259694904088974
+      }
+    },
+    {
+      "cell_id": 254,
+      "x": 1680,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.0,
+        "vegetation": 0.04082801565527916,
+        "shadow": 0.7023611068725586,
+        "containers": 0.0,
+        "water_proximity": 0.8703793883323669,
+        "stagnant_water": 0.2670936584472656
+      }
+    },
+    {
+      "cell_id": 255,
+      "x": 1800,
+      "y": 1020,
+      "width": 120,
+      "height": 60,
+      "features": {
+        "water": 0.02361111156642437,
+        "vegetation": 0.2068815380334854,
+        "shadow": 0.21916666626930237,
+        "containers": 0.0,
+        "water_proximity": 0.9246200323104858,
+        "stagnant_water": 0.2519136071205139
+      }
+    }
+  ]
+}
